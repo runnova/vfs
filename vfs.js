@@ -8,6 +8,10 @@ const LOCK_NAME = "ozone-vfs"
 const NODE_CACHE_MAX = 2000
 const MAX_IDX_NAME = 180
 
+function safeEmit() {
+  return 0
+}
+
 function tryParseJSON(text) {
   try { return JSON.parse(text) } catch { return null }
 }
